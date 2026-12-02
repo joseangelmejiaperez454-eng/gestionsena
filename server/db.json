@@ -58,17 +58,6 @@
       "fechaNacimiento": "2004-01-10",
       "ciudad": "Neiva",
       "estado": "Inactivo"
-    },
-    {
-      "documento": "1076506635",
-      "nombres": "Jose",
-      "apellidos": "Mejia",
-      "correo": "joseangelmejiaperez454@gmail.com",
-      "telefono": "3228380776",
-      "fechaNacimiento": "2009-01-14",
-      "ciudad": "Neiva",
-      "estado": "Activo",
-      "id": "0GDauru"
     }
   ],
   "instructores": [

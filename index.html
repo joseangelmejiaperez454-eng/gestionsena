@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestión académica · SENA</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<aside>
+  <h1>Gestión académica</h1>
+  <nav id="menu" style="display:grid;gap:6px"></nav>
+  <div id="estado">Conectando…</div>
+</aside>
+
+<main>
+  <div id="aviso"></div>
+  <div class="cabecera">
+    <h2 id="titulo"></h2>
+    <div class="herr">
+      <input id="buscar" type="search" placeholder="Buscar…" aria-label="Buscar">
+      <button id="btnNuevo" class="primario">Agregar</button>
+    </div>
+  </div>
+  <div class="tabla-wrap">
+    <table>
+      <thead id="thead"></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div id="vacio" class="vacio" hidden>No hay registros. Usa "Agregar" para crear el primero.</div>
+  </div>
+</main>
+
+<dialog id="modal">
+  <form id="form" method="dialog">
+    <h3 id="modalTitulo"></h3>
+    <div id="campos" style="display:grid;gap:12px"></div>
+    <div class="botones">
+      <button type="button" id="cancelar">Cancelar</button>
+      <button type="submit" class="primario">Guardar</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast"></div>
+<script src="js/app.js"></script>
+</body>
+</html>

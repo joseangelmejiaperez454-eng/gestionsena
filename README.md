@@ -25,8 +25,8 @@ La página (HTML, CSS y JavaScript) consume esa API con `fetch`, y la misma API 
 
 ## Cómo ejecutarlo
 ```bash
-git clone https://github.com/TU_USUARIO/TU_REPO.git
-cd TU_REPO
+git clone https://github.com/joseangelmejiaperez454-eng/gestionsena.git
+cd gestionsena
 npm install
 npm start
 ```

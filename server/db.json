@@ -15,6 +15,14 @@
       "nivel": "Técnico",
       "duracion": 15,
       "estado": true
+    },
+    {
+      "nombre": "Jose Angel Mejia Perez",
+      "codigo": "wefewd",
+      "nivel": "Especialización",
+      "duracion": 16,
+      "estado": false,
+      "id": "SmG2jET"
     }
   ],
   "aprendices": [

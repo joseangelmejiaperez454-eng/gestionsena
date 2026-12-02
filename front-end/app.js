@@ -120,7 +120,7 @@ async function cargarTodo() {
     $("estado").className = "error";
     $("aviso").style.display = "block";
     $("aviso").innerHTML = `No se pudo conectar con <code>${API}</code>.<br>
-      Abre una terminal en la carpeta del proyecto y ejecuta <code>npm start</code>, luego recarga esta página.<br>
+      Abre una terminal en la carpeta <code>server</code> y ejecuta <code>npm start</code>, luego recarga esta página.<br>
       <small>Detalle: ${esc(e.message)}</small>`;
   }
   pintarMenu();
@@ -211,7 +211,7 @@ async function guardar(ev) {
   ev.preventDefault();
   const cuerpo = leerForm();
   try {
-    if (editandoId !== null) await api(`${actual}/${editandoId}`, { method: "PATCH", body: JSON.stringify(cuerpo) });
+    if (editandoId !== null) await api(`${actual}/${editandoId}`, { method: "PUT", body: JSON.stringify(cuerpo) });
     else await api(actual, { method: "POST", body: JSON.stringify(cuerpo) });
     $("modal").close();
     toast(editandoId !== null ? "Cambios guardados" : "Registro creado");

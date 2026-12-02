@@ -8,6 +8,7 @@ button,input,select,textarea{font:inherit}
 
 aside{background:var(--noche);color:#fff;padding:20px 14px;display:flex;flex-direction:column;gap:6px}
 aside h1{font-size:1.05rem;margin:0 8px 14px;line-height:1.3}
+#menu{display:grid;gap:6px}
 aside button{display:flex;justify-content:space-between;align-items:center;background:none;border:0;color:#cfd9d2;padding:10px 12px;border-radius:8px;cursor:pointer;text-align:left}
 aside button:hover{background:#1f3127}
 aside button.activo{background:var(--verde);color:#fff}
@@ -44,6 +45,7 @@ dialog{border:0;border-radius:12px;padding:0;width:min(540px,94vw);box-shadow:0 
 dialog::backdrop{background:rgba(10,20,14,.55)}
 dialog form{padding:22px;display:grid;gap:12px;max-height:88vh;overflow:auto}
 dialog h3{margin:0}
+#campos{display:grid;gap:12px}
 label{display:grid;gap:4px;font-size:.85rem;color:var(--muted)}
 label span.req{color:var(--rojo)}
 .botones{display:flex;justify-content:flex-end;gap:8px;margin-top:6px}

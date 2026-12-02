@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gestión académica · SENA</title>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <aside>
   <h1>Gestión académica</h1>
-  <nav id="menu" style="display:grid;gap:6px"></nav>
+  <nav id="menu"></nav>
   <div id="estado">Conectando…</div>
 </aside>
 
@@ -35,7 +35,7 @@
 <dialog id="modal">
   <form id="form" method="dialog">
     <h3 id="modalTitulo"></h3>
-    <div id="campos" style="display:grid;gap:12px"></div>
+    <div id="campos"></div>
     <div class="botones">
       <button type="button" id="cancelar">Cancelar</button>
       <button type="submit" class="primario">Guardar</button>
@@ -44,6 +44,6 @@
 </dialog>
 
 <div id="toast"></div>
-<script src="js/app.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

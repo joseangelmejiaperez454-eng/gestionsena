@@ -1,0 +1,13 @@
+{
+  "name": "gestion-sena",
+  "version": "1.0.0",
+  "description": "Aplicativo web CRUD con json-server como base de datos (programas, aprendices, instructores, cursos, matrículas y calificaciones)",
+  "scripts": {
+    "start": "json-server db.json --port 3000"
+  },
+  "keywords": ["json-server", "crud", "sena"],
+  "license": "ISC",
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
